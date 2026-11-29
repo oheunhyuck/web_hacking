@@ -1,6 +1,6 @@
 # webhacking.kr old-05 Write-up
 
-> 클라이언트 측 검증 우회 + SQL truncation 을 이용한 admin 가입 문제 · 2026-11-29
+> 클라이언트 측 검증 우회 + SQL truncation 을 이용한 admin 가입 문제 
 
 ## 문제 개요
 
