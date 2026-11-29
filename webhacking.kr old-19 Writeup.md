@@ -1,6 +1,6 @@
 # webhacking.kr old-19 Writeup
 
-Nov 29, 2026 · @은혁
+
 
 **유형** · Cookie 기반 인증 우회 (취약한 쿠키 설계)
 
